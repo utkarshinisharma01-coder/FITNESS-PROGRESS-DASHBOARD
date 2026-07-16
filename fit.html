@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fitness Progress Dashboard</title>
+<link rel="stylesheet" href="fit.css">
+</head>
+<body>
+
+<div class="container">
+
+<h1>Fitness Progress Dashboard</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2>Weight</h2>
+<input type="number" id="weight" placeholder="Enter Weight (kg)">
+</div>
+
+<div class="card">
+<h2>Height</h2>
+<input type="number" id="height" placeholder="Enter Height (cm)">
+</div>
+
+<div class="card">
+<h2>Water Intake</h2>
+<input type="number" id="water" placeholder="Glasses">
+</div>
+
+<div class="card">
+<h2>Steps</h2>
+<input type="number" id="steps" placeholder="Today's Steps">
+</div>
+
+</div>
+
+<button onclick="calculate()">Calculate Progress</button>
+
+<div class="result">
+
+<h2 id="bmi">BMI :</h2>
+
+<h2 id="status">Status :</h2>
+
+<h2 id="calories">Calories Burned :</h2>
+
+</div>
+
+<h2>Workout Completion</h2>
+
+<div class="progress-container">
+<div class="progress-bar" id="progress"></div>
+</div>
+
+</div>
+
+<script src="fit.js"></script>
+
+</body>
+</html>
